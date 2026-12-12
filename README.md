@@ -1,0 +1,47 @@
+# Advent of Code 2026
+
+Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.com/2026) in **C++20**, with separate standalone implementations for Part 1 and Part 2 of each day.
+
+---
+
+## Progress
+
+| Day | Title | Part 1 | Part 2 | Code | Notes |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [P1](days/day01_dusty_shed/part1.cpp) · [P2](days/day01_dusty_shed/part2.cpp) | [README](days/day01_dusty_shed/README.md) |
+
+---
+
+## Structure
+
+```text
+.
+├── .gitignore
+├── Makefile
+├── README.md
+└── days/
+    └── day01_dusty_shed/
+        ├── README.md
+        ├── input.txt
+        ├── part1.cpp
+        └── part2.cpp
+```
+
+---
+
+## How to Run
+
+```bash
+# Compile and run both parts for Day 1 (reads days/day01_*/input.txt if present)
+make run DAY=1
+
+# Compile and run a specific part
+make run DAY=1 PART=1
+make run DAY=1 PART=2
+
+# Compile only
+make compile DAY=1
+
+# Clean build artifacts
+make clean
+```

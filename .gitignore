@@ -1,0 +1,18 @@
+# Build artifacts and compiled binaries
+build/
+*.out
+*.exe
+*.o
+main
+a.out
+
+# Local environment / secrets
+.env
+
+# IDE / OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
