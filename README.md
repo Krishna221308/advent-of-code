@@ -18,6 +18,7 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [P1](days/day08_word_pass/part1.cpp) · [P2](days/day08_word_pass/part2.cpp) | [README](days/day08_word_pass/README.md) |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⏳ | [P1](days/day09_peaceful_parlor/part1.cpp) | [README](days/day09_peaceful_parlor/README.md) |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | [P1](days/day10_icy_expanse/part1.cpp) · [P2](days/day10_icy_expanse/part2.cpp) | [README](days/day10_icy_expanse/README.md) |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐ | ⭐ | [P1](days/day11_sprawling_warehouse/part1.cpp) · [P2](days/day11_sprawling_warehouse/part2.cpp) | [README](days/day11_sprawling_warehouse/README.md) |
 
 ---
 
@@ -73,7 +74,12 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
     │   ├── README.md
     │   ├── input.txt
     │   └── part1.cpp
-    └── day10_icy_expanse/
+    ├── day10_icy_expanse/
+    │   ├── README.md
+    │   ├── input.txt
+    │   ├── part1.cpp
+    │   └── part2.cpp
+    └── day11_sprawling_warehouse/
         ├── README.md
         ├── input.txt
         ├── part1.cpp
