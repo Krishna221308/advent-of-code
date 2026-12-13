@@ -16,6 +16,8 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | [P1](days/day06_obscured_airfield/part1.cpp) · [P2](days/day06_obscured_airfield/part2.cpp) | [README](days/day06_obscured_airfield/README.md) |
 | 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | [P1](days/day07_lava_flows/part1.cpp) · [P2](days/day07_lava_flows/part2.cpp) | [README](days/day07_lava_flows/README.md) |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [P1](days/day08_word_pass/part1.cpp) · [P2](days/day08_word_pass/part2.cpp) | [README](days/day08_word_pass/README.md) |
+| 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⏳ | [P1](days/day09_peaceful_parlor/part1.cpp) | [README](days/day09_peaceful_parlor/README.md) |
+| 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | [P1](days/day10_icy_expanse/part1.cpp) · [P2](days/day10_icy_expanse/part2.cpp) | [README](days/day10_icy_expanse/README.md) |
 
 ---
 
@@ -62,7 +64,16 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
     │   ├── input.txt
     │   ├── part1.cpp
     │   └── part2.cpp
-    └── day08_word_pass/
+    ├── day08_word_pass/
+    │   ├── README.md
+    │   ├── input.txt
+    │   ├── part1.cpp
+    │   └── part2.cpp
+    ├── day09_peaceful_parlor/
+    │   ├── README.md
+    │   ├── input.txt
+    │   └── part1.cpp
+    └── day10_icy_expanse/
         ├── README.md
         ├── input.txt
         ├── part1.cpp
