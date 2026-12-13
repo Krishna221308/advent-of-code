@@ -12,6 +12,7 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
 | 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | [P1](days/day02_fulminating_farmland/part1.cpp) · [P2](days/day02_fulminating_farmland/part2.cpp) | [README](days/day02_fulminating_farmland/README.md) |
 | 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ | [P1](days/day03_foggy_forest/part1.cpp) · [P2](days/day03_foggy_forest/part2.cpp) | [README](days/day03_foggy_forest/README.md) |
 | 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ | [P1](days/day04_perilous_pier/part1.cpp) · [P2](days/day04_perilous_pier/part2.cpp) | [README](days/day04_perilous_pier/README.md) |
+| 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ | [P1](days/day05_rhythmic_factory/part1.cpp) · [P2](days/day05_rhythmic_factory/part2.cpp) | [README](days/day05_rhythmic_factory/README.md) |
 
 ---
 
@@ -38,7 +39,12 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
     │   ├── input.txt
     │   ├── part1.cpp
     │   └── part2.cpp
-    └── day04_perilous_pier/
+    ├── day04_perilous_pier/
+    │   ├── README.md
+    │   ├── input.txt
+    │   ├── part1.cpp
+    │   └── part2.cpp
+    └── day05_rhythmic_factory/
         ├── README.md
         ├── input.txt
         ├── part1.cpp
