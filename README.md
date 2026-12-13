@@ -9,6 +9,7 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
 | Day | Title | Part 1 | Part 2 | Code | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [P1](days/day01_dusty_shed/part1.cpp) · [P2](days/day01_dusty_shed/part2.cpp) | [README](days/day01_dusty_shed/README.md) |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | [P1](days/day02_fulminating_farmland/part1.cpp) · [P2](days/day02_fulminating_farmland/part2.cpp) | [README](days/day02_fulminating_farmland/README.md) |
 
 ---
 
@@ -20,7 +21,12 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
 ├── Makefile
 ├── README.md
 └── days/
-    └── day01_dusty_shed/
+    ├── day01_dusty_shed/
+    │   ├── README.md
+    │   ├── input.txt
+    │   ├── part1.cpp
+    │   └── part2.cpp
+    └── day02_fulminating_farmland/
         ├── README.md
         ├── input.txt
         ├── part1.cpp
