@@ -14,6 +14,7 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
 | 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ | [P1](days/day04_perilous_pier/part1.cpp) · [P2](days/day04_perilous_pier/part2.cpp) | [README](days/day04_perilous_pier/README.md) |
 | 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ | [P1](days/day05_rhythmic_factory/part1.cpp) · [P2](days/day05_rhythmic_factory/part2.cpp) | [README](days/day05_rhythmic_factory/README.md) |
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | [P1](days/day06_obscured_airfield/part1.cpp) · [P2](days/day06_obscured_airfield/part2.cpp) | [README](days/day06_obscured_airfield/README.md) |
+| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | [P1](days/day07_lava_flows/part1.cpp) · [P2](days/day07_lava_flows/part2.cpp) | [README](days/day07_lava_flows/README.md) |
 
 ---
 
@@ -50,7 +51,12 @@ Solutions and concise write-ups for [Advent of Code 2026](https://adventofcode.c
     │   ├── input.txt
     │   ├── part1.cpp
     │   └── part2.cpp
-    └── day06_obscured_airfield/
+    ├── day06_obscured_airfield/
+    │   ├── README.md
+    │   ├── input.txt
+    │   ├── part1.cpp
+    │   └── part2.cpp
+    └── day07_lava_flows/
         ├── README.md
         ├── input.txt
         ├── part1.cpp
