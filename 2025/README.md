@@ -1,0 +1,47 @@
+# Advent of Code 2025
+
+Solutions and concise write-ups for [Advent of Code 2025](https://adventofcode.com/2025) in **C++20**, with separate standalone implementations for Part 1 and Part 2 of each day.
+
+---
+
+## Progress
+
+| Day | Title | Part 1 | Part 2 | Code | Notes |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| 01 | [Secret Entrance](https://adventofcode.com/2025/day/1) | ⭐ | ⭐ | [P1](days/day01_secret_entrance/part1.cpp) · [P2](days/day01_secret_entrance/part2.cpp) | [README](days/day01_secret_entrance/README.md) |
+
+---
+
+## Structure
+
+```text
+2025/
+├── README.md
+└── days/
+    └── day01_secret_entrance/
+        ├── README.md
+        ├── input.txt
+        ├── part1.cpp
+        └── part2.cpp
+```
+
+---
+
+## How to Run
+
+Run from the repository root:
+
+```bash
+# Compile and run both parts for Day 1 (reads 2025/days/day01_*/input.txt if present)
+make run YEAR=2025 DAY=1
+
+# Compile and run a specific part
+make run YEAR=2025 DAY=1 PART=1
+make run YEAR=2025 DAY=1 PART=2
+
+# Compile only
+make compile YEAR=2025 DAY=1
+
+# Clean build artifacts
+make clean
+```
