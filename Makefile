@@ -62,12 +62,18 @@ bench:
 			inp="$$dir/input.txt"; \
 			bin="$(BUILD_DIR)/$(YEAR)_day$${day}_$$p"; \
 			if [ -s "$$src" ] && [ -s "$$inp" ]; then \
-				$(CXX) $(CXXFLAGS) "$$src" -o "$$bin" || exit $$?; \
+				if ! $(CXX) $(CXXFLAGS) "$$src" -o "$$bin" 2>/dev/null; then \
+					printf "%s Day %s (%-5s)  [   skip   ]  (compile failed)\n" "$(YEAR)" "$$day" "$$p"; \
+					continue; \
+				fi; \
 				t0=$$EPOCHREALTIME; \
 				out=$$("$$bin" < "$$inp"); \
 				rc=$$?; \
 				t1=$$EPOCHREALTIME; \
-				[ $$rc -eq 0 ] || exit $$rc; \
+				if [ $$rc -ne 0 ]; then \
+					printf "%s Day %s (%-5s)  [  failed  ]  (exit %d)\n" "$(YEAR)" "$$day" "$$p" "$$rc"; \
+					continue; \
+				fi; \
 				ms=$$(awk -v t0="$$t0" -v t1="$$t1" 'BEGIN { printf "%.2f", (t1 - t0) * 1000 }'); \
 				printf "%s Day %s (%-5s)  [%6s ms]  %s\n" "$(YEAR)" "$$day" "$$p" "$$ms" "$$(printf '%s' "$$out" | tr '\n' ' ')"; \
 			fi; \
