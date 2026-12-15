@@ -50,12 +50,15 @@ Solutions and concise write-ups for [Advent of Code 2025](https://adventofcode.c
 Run from the repository root:
 
 ```bash
-# Compile and run both parts for Day 1 (reads 2025/days/day01_*/input.txt if present)
+# Compile, run, and time both parts for Day 1 (reads 2025/days/day01_*/input.txt if present)
 make run YEAR=2025 DAY=1
 
-# Compile and run a specific part
+# Compile, run, and time a specific part
 make run YEAR=2025 DAY=1 PART=1
 make run YEAR=2025 DAY=1 PART=2
+
+# Benchmark all completed days for 2025
+make bench YEAR=2025
 
 # Compile only
 make compile YEAR=2025 DAY=1
