@@ -9,6 +9,7 @@ Solutions and concise write-ups for [Advent of Code 2025](https://adventofcode.c
 | Day | Title | Part 1 | Part 2 | Code | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | 01 | [Secret Entrance](https://adventofcode.com/2025/day/1) | ⭐ | ⭐ | [P1](days/day01_secret_entrance/part1.cpp) · [P2](days/day01_secret_entrance/part2.cpp) | [README](days/day01_secret_entrance/README.md) |
+| 02 | [Gift Shop](https://adventofcode.com/2025/day/2) | ⭐ | ⭐ | [P1](days/day02_gift_shop/part1.cpp) · [P2](days/day02_gift_shop/part2.cpp) | [README](days/day02_gift_shop/README.md) |
 
 ---
 
@@ -18,7 +19,12 @@ Solutions and concise write-ups for [Advent of Code 2025](https://adventofcode.c
 2025/
 ├── README.md
 └── days/
-    └── day01_secret_entrance/
+    ├── day01_secret_entrance/
+    │   ├── README.md
+    │   ├── input.txt
+    │   ├── part1.cpp
+    │   └── part2.cpp
+    └── day02_gift_shop/
         ├── README.md
         ├── input.txt
         ├── part1.cpp
