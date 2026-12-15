@@ -11,6 +11,7 @@ Solutions and concise write-ups for [Advent of Code 2025](https://adventofcode.c
 | 01 | [Secret Entrance](https://adventofcode.com/2025/day/1) | ⭐ | ⭐ | [P1](days/day01_secret_entrance/part1.cpp) · [P2](days/day01_secret_entrance/part2.cpp) | [README](days/day01_secret_entrance/README.md) |
 | 02 | [Gift Shop](https://adventofcode.com/2025/day/2) | ⭐ | ⭐ | [P1](days/day02_gift_shop/part1.cpp) · [P2](days/day02_gift_shop/part2.cpp) | [README](days/day02_gift_shop/README.md) |
 | 03 | [Lobby](https://adventofcode.com/2025/day/3) | ⭐ | ⭐ | [P1](days/day03_lobby/part1.cpp) · [P2](days/day03_lobby/part2.cpp) | [README](days/day03_lobby/README.md) |
+| 04 | [Printing Department](https://adventofcode.com/2025/day/4) | ⭐ | ⭐ | [P1](days/day04_printing_department/part1.cpp) · [P2](days/day04_printing_department/part2.cpp) | [README](days/day04_printing_department/README.md) |
 
 ---
 
@@ -30,7 +31,12 @@ Solutions and concise write-ups for [Advent of Code 2025](https://adventofcode.c
     │   ├── input.txt
     │   ├── part1.cpp
     │   └── part2.cpp
-    └── day03_lobby/
+    ├── day03_lobby/
+    │   ├── README.md
+    │   ├── input.txt
+    │   ├── part1.cpp
+    │   └── part2.cpp
+    └── day04_printing_department/
         ├── README.md
         ├── input.txt
         ├── part1.cpp
