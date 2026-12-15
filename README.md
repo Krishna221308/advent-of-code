@@ -9,7 +9,7 @@ Solutions and concise write-ups for [Advent of Code](https://adventofcode.com) i
 | Year | Days | Stars | Details |
 | :---: | :---: | :---: | :---: |
 | [2026](2026/README.md) | 12 | 22 ⭐ | [2026 Progress](2026/README.md) |
-| [2025](2025/README.md) | 4 | 8 ⭐ | [2025 Progress](2025/README.md) |
+| [2025](2025/README.md) | 5 | 10 ⭐ | [2025 Progress](2025/README.md) |
 
 ---
 
@@ -32,7 +32,8 @@ Solutions and concise write-ups for [Advent of Code](https://adventofcode.com) i
         ├── day01_secret_entrance/
         ├── day02_gift_shop/
         ├── day03_lobby/
-        └── day04_printing_department/
+        ├── day04_printing_department/
+        └── day05_cafeteria/
 ```
 
 ---
