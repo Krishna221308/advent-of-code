@@ -113,7 +113,7 @@ int main() {
             temp += s[i];
             i++;
         }
-        u = stoi(s);
+        u = stoi(temp);
         vis[u] = 1;
         i++;
         temp = "";
