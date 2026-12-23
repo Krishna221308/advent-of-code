@@ -16,6 +16,7 @@ Solutions and concise write-ups for [Advent of Code 2025](https://adventofcode.c
 | 06 | [Trash Compactor](https://adventofcode.com/2025/day/6) | ⭐ | ⭐ | [P1](days/day06_trash_compactor/part1.cpp) · [P2](days/day06_trash_compactor/part2.cpp) | [README](days/day06_trash_compactor/README.md) |
 | 07 | [Laboratories](https://adventofcode.com/2025/day/7) | ⭐ | ⭐ | [P1](days/day07_laboratories/part1.cpp) · [P2](days/day07_laboratories/part2.cpp) | [README](days/day07_laboratories/README.md) |
 | 08 | [Playground](https://adventofcode.com/2025/day/8) | ⭐ | ⭐ | [P1](days/day08_playground/part1.cpp) · [P2](days/day08_playground/part2.cpp) | [README](days/day08_playground/README.md) |
+| 10 | [Factory](https://adventofcode.com/2025/day/10) | ⭐ | ⭐ | [P1](days/day10_factory/part1.cpp) · [P2](days/day10_factory/part2.cpp) | [README](days/day10_factory/README.md) |
 
 ---
 
@@ -60,7 +61,12 @@ Solutions and concise write-ups for [Advent of Code 2025](https://adventofcode.c
     │   ├── input.txt
     │   ├── part1.cpp
     │   └── part2.cpp
-    └── day08_playground/
+    ├── day08_playground/
+    │   ├── README.md
+    │   ├── input.txt
+    │   ├── part1.cpp
+    │   └── part2.cpp
+    └── day10_factory/
         ├── README.md
         ├── input.txt
         ├── part1.cpp
